@@ -1,0 +1,9 @@
+{"bpm":124,"key":-2,"scenes":[
+{"say":["In 1970, a dead whale washed up on a beach in Oregon.","And it really stank."],"fx":[[0,0,"splash",0.25],[0,0.6,"thud",0.7],[1,0.2,"buzz",0.13]]},
+{"say":["It was 45 feet long, and weighed eight tons.","Nobody knew how to move it."],"fx":[[0,0.6,"pop",0.3],[0,1.9,"thud",0.7],[1,0.3,"boing",0.14]]},
+{"say":["So the highway department had an idea.","Blow it up!"],"fx":[[0,1.3,"ding",0.16],[1,0.1,"boing",0.18]]},
+{"say":["They thought it would turn into tiny snacks for the seagulls."],"fx":[[0,1.2,"pop",0.3,6,0.25]]},
+{"say":["A crowd stood a quarter mile away to watch.","Three, two, one..."],"fx":[[1,0,"pop",0.4,3,0.42],[1,1.4,"boom",0.9]]},
+{"say":["It rained blubber!","And one giant chunk flattened a car."],"fx":[[0,0,"boom",0.35],[0,0.3,"thud",0.4,6,0.2],[1,1.0,"boom",0.6],[1,1.05,"clank",0.35],[1,1.6,"honk",0.1]]},
+{"say":["Luckily, nobody was hurt.","But most of the whale was still there!"],"fx":[[0,0.4,"ding",0.12],[1,0.8,"buzz",0.15]]},
+{"say":["Today, the town even has a park named after it.","Would you have stood that close?"],"fx":[[0,1.0,"cheer",0.14],[1,0.5,"pop",0.3]]}]}
