@@ -6,7 +6,9 @@ SR=24000;out=[np.zeros(int(.15*SR))];pos=.15;sc=[]
 for si,lines in enumerate(S):
   st=0 if si==0 else pos;words=[];marks=[]
   for l in lines:
-    a,_=k.create(l,voice=J.get('voice','am_puck'),speed=1.12,lang='en-us')
+    sp=l
+    for x,y in J.get('pronounce',{}).items():sp=sp.replace(x,y)
+    a,_=k.create(sp,voice=J.get('voice','am_puck'),speed=1.12,lang='en-us')
     nz=np.where(np.abs(a)>.012)[0];a=a[max(0,nz[0]-300):nz[-1]+1200]
     d=len(a)/SR;ws=l.split();wt=[len(k.tokenizer.phonemize(w,'en-us'))+1+(3 if w[-1] in ',?!.' and i<len(ws)-1 else 0) for i,w in enumerate(ws)]
     c=0;marks.append(round(pos-st,3))

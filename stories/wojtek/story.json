@@ -1,0 +1,9 @@
+{"bpm":118,"key":-3,"pronounce":{"Wojtek":"Voytek"},"scenes":[
+{"say":["This bear was a real soldier in World War Two.","He even had a rank."],"fx":[[0,0.5,"growl",0.14],[1,0.2,"ding",0.15]]},
+{"say":["In 1942, Polish soldiers in Iran adopted an orphaned bear cub.","They named him Wojtek."],"fx":[[0,1.2,"boing",0.12],[1,0.3,"growl",0.1],[1,0.4,"ding",0.12]]},
+{"say":["He wrestled with the troops,","and rode in their trucks."],"fx":[[0,0.2,"growl",0.14],[0,0.8,"thud",0.5],[1,0,"engine",0.07,1.8],[1,0.7,"honk",0.1]]},
+{"say":["Then they had to sail for Italy.","But pets were not allowed!"],"fx":[[0,0.2,"splash",0.1],[1,0.4,"buzz",0.16]]},
+{"say":["So they made him a private in the army,","with his own service number."],"fx":[[0,1.0,"thud",0.7],[0,1.0,"ding",0.14],[1,0.3,"pop",0.3]]},
+{"say":["At the Battle of Monte Cassino, he copied the soldiers,","and helped carry heavy crates of ammunition."],"fx":[[0,0,"steps",0.2,6,0.27],[1,0.8,"growl",0.12]]},
+{"say":["He was promoted to corporal,","and a bear became the company badge!"],"fx":[[0,0.7,"cheer",0.16],[1,0.5,"ding",0.16]]},
+{"say":["After the war, he retired to Edinburgh Zoo, and old army friends came to visit.","Would you serve with a bear?"],"fx":[[0,2.2,"cheer",0.1],[1,0.4,"growl",0.13],[1,0.5,"pop",0.3]]}]}

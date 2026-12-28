@@ -7,5 +7,5 @@ python3 -c "import kokoro_onnx,soundfile" 2>/dev/null || pip install --break-sys
 B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -s kokoro.onnx ] || curl -sSL -o kokoro.onnx $B/kokoro-v1.0.int8.onnx
 [ -s voices.bin ] || curl -sSL -o voices.bin $B/voices-v1.0.bin
-cp $K/{lib.js,index.html,cap.ttf,voice.py,sound.py,render.py} $K/../../stories/$1/* $W/
+cp $K/{lib.js,index.html,cap.ttf,voice.py,sound.py,render.py,sheet.py} $K/../../stories/$1/* $W/
 ln -sfn /home/claude/reel/node_modules $W/node_modules; ln -sf /home/claude/reel/{kokoro.onnx,voices.bin} $W/
