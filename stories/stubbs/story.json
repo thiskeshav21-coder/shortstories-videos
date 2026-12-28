@@ -1,0 +1,9 @@
+{"bpm":122,"key":4,"scenes":[
+{"say":["This cat was the mayor of a town in Alaska.","For twenty years!"],"fx":[[0,0.4,"meow",0.16],[0,0.9,"cheer",0.12],[1,0.2,"ding",0.16]]},
+{"say":["In 1997, a store manager found him in a box of kittens.","He had almost no tail, so she named him Stubbs."],"fx":[[0,1.5,"pop",0.3,3,0.15],[0,2.1,"meow",0.13],[1,0.4,"boing",0.13]]},
+{"say":["The town had no human mayor,","so Stubbs became the honorary one!"],"fx":[[0,0.5,"buzz",0.1],[1,0.4,"thud",0.6],[1,0.5,"ding",0.15],[1,1.1,"meow",0.12]]},
+{"say":["His office was the general store, where tourists lined up to meet him."],"fx":[[0,1.5,"pop",0.35,5,0.36],[0,2.6,"meow",0.13]]},
+{"say":["Every afternoon, he strolled next door,","and drank catnip water from a fancy glass."],"fx":[[0,0.2,"steps",0.08,1.6,0.16],[1,0.4,"ding",0.12],[1,1.2,"boing",0.09]]},
+{"say":["His manager said he was honest,","and he never raised taxes."],"fx":[[0,0.5,"cheer",0.1],[1,0.6,"ding",0.16]]},
+{"say":["In 2014, fans even ran him for the U.S. Senate.","He lost."],"fx":[[0,0.6,"cheer",0.14],[1,0.1,"buzz",0.17],[1,0.5,"meow",0.1]]},
+{"say":["Stubbs passed away in 2017, at twenty years old.","So, would you vote for a cat?"],"fx":[[0,0.5,"ding",0.09],[1,0.5,"meow",0.15],[1,0.7,"pop",0.3]]}]}
