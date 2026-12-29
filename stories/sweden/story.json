@@ -1,0 +1,9 @@
+{"bpm":130,"key":0,"scenes":[
+{"say":["In 1967, an entire country switched sides of the road.","In ten minutes!"],"fx":[[0,0,"engine",0.06,3],[0,1.6,"honk",0.12,2,0.4],[1,0.2,"ding",0.16]]},
+{"say":["Swedes had driven on the left since the 1700s.","But their neighbors drove on the right!"],"fx":[[0,0,"engine",0.05,2.5],[1,0.5,"honk",0.15,3,0.35],[1,0.4,"boing",0.12]]},
+{"say":["So the country held a vote, and 83 percent said no!","The government did it anyway."],"fx":[[0,1.6,"thud",0.6],[0,1.7,"buzz",0.13],[1,0.5,"thud",0.7]]},
+{"say":["They put up 360,000 road signs,","and printed the logo on milk cartons, and even underwear!"],"fx":[[0,0.3,"pop",0.3,7,0.22],[1,0.9,"thud",0.4],[1,2.0,"boing",0.18]]},
+{"say":["There was even a hit song about keeping to the right."],"fx":[[0,0.3,"cheer",0.13],[0,1.6,"ding",0.12]]},
+{"say":["Then, at 4:50 in the morning, every car had to stop,","and carefully cross to the other side."],"fx":[[0,0.6,"ding",0.14],[0,2.2,"boing",0.08],[1,0,"engine",0.07,2.2],[1,0.6,"honk",0.07,2,0.7]]},
+{"say":["At five o'clock, the whole country drove off on the right.","And at first, accidents actually went down!"],"fx":[[0,0.2,"ding",0.16],[0,0.5,"engine",0.07,2.6],[1,0.5,"cheer",0.15]]},
+{"say":["So, does your country drive on the left, or the right?"],"fx":[[0,1.4,"pop",0.35,2,0.55],[0,2.4,"honk",0.1]]}]}
