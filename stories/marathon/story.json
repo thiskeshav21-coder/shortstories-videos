@@ -1,9 +1,258 @@
-{"bpm":132,"key":2,"scenes":[
-{"say":["In 1904, this man finished first in the Olympic marathon.","He took a car."],"fx":[[0,0,"steps",0.2,3,0.17],[1,0,"honk",0.14,2,0.45],[1,0.1,"engine",0.08,1.2]]},
-{"say":["Fred Lorz got cramps at mile nine,","so he hitched a ride, and waved at the other runners."],"fx":[[0,0,"engine",0.06,5.5],[1,0.9,"honk",0.1,2,0.6]]},
-{"say":["Then the car broke down!","So he jogged the rest, and crossed the line first."],"fx":[[0,0.5,"clank",0.25],[0,0.6,"boing",0.15],[1,0,"steps",0.2,2.4,0.17],[1,1.9,"cheer",0.16]]},
-{"say":["Meanwhile, a Cuban mailman stopped to eat some apples.","They were rotten."],"fx":[[0,1.6,"crunch",0.25,3,0.45],[1,0.1,"buzz",0.12]]},
-{"say":["So he took a nap.","And still finished fourth!"],"fx":[[0,0.2,"snore",0.18],[1,0.2,"cheer",0.16],[1,0.35,"ding",0.15]]},
-{"say":["Another runner was chased about a mile off course,","by wild dogs!"],"fx":[[0,0,"steps",0.16,4,0.08],[0,0.4,"bark",0.14,9,0.41]]},
-{"say":["Fred confessed, and was disqualified.","But the next year, he won the Boston Marathon. For real."],"fx":[[0,1.1,"buzz",0.16],[1,0.7,"cheer",0.16],[1,1.0,"ding",0.14]]},
-{"say":["So, car, nap, or dogs?","How would you lose this race?"],"fx":[[0,0.4,"honk",0.1],[0,0.85,"snore",0.12],[0,1.3,"bark",0.14,2,0.25],[1,0.4,"pop",0.3]]}]}
+{
+"bpm": 132,
+"key": 2,
+"scenes": [
+{
+"say": [
+"In 1904, this man finished first in the Olympic marathon.",
+"He took a car."
+],
+"fx": [
+[
+0,
+0,
+"steps",
+0.2,
+3,
+0.17
+],
+[
+1,
+0,
+"honk",
+0.14,
+2,
+0.45
+],
+[
+1,
+0.1,
+"engine",
+0.08,
+1.2
+]
+]
+},
+{
+"say": [
+"Fred Lorz got cramps at mile nine,",
+"so he hitched a ride, and waved at the other runners."
+],
+"fx": [
+[
+0,
+0,
+"engine",
+0.06,
+5.5
+],
+[
+1,
+0.9,
+"honk",
+0.1,
+2,
+0.6
+]
+]
+},
+{
+"say": [
+"Then the car broke down!",
+"So he jogged the rest, and crossed the line first."
+],
+"fx": [
+[
+0,
+0.5,
+"clank",
+0.25
+],
+[
+0,
+0.6,
+"boing",
+0.15
+],
+[
+1,
+0,
+"steps",
+0.2,
+2.4,
+0.17
+],
+[
+1,
+1.9,
+"cheer",
+0.16
+]
+]
+},
+{
+"say": [
+"Meanwhile, a Cuban mailman stopped to eat some apples.",
+"They were rotten."
+],
+"fx": [
+[
+0,
+1.6,
+"crunch",
+0.25,
+3,
+0.45
+],
+[
+1,
+0.1,
+"buzz",
+0.12
+]
+]
+},
+{
+"say": [
+"So he took a nap.",
+"And still finished fourth!"
+],
+"fx": [
+[
+0,
+0.2,
+"snore",
+0.18
+],
+[
+1,
+0.2,
+"cheer",
+0.16
+],
+[
+1,
+0.35,
+"ding",
+0.15
+]
+]
+},
+{
+"say": [
+"Another runner was chased about a mile off course,",
+"by wild dogs!"
+],
+"fx": [
+[
+0,
+0,
+"steps",
+0.16,
+4,
+0.08
+],
+[
+0,
+0.4,
+"bark",
+0.14,
+9,
+0.41
+]
+]
+},
+{
+"say": [
+"Fred confessed, and was disqualified.",
+"But the next year, he won the Boston Marathon. For real."
+],
+"fx": [
+[
+0,
+1.1,
+"buzz",
+0.16
+],
+[
+1,
+0.7,
+"cheer",
+0.16
+],
+[
+1,
+1.0,
+"ding",
+0.14
+]
+]
+},
+{
+"say": [
+"So, car, nap, or dogs?",
+"How would you lose this race?"
+],
+"fx": [
+[
+0,
+0.4,
+"honk",
+0.1
+],
+[
+0,
+0.85,
+"snore",
+0.12
+],
+[
+0,
+1.3,
+"bark",
+0.14,
+2,
+0.25
+],
+[
+1,
+0.4,
+"pop",
+0.3
+]
+]
+},
+{
+"say": [
+"Subscribe for crazy stories every day!"
+],
+"fx": [
+[
+0,
+0,
+"pop",
+0.3
+],
+[
+0,
+0.95,
+"pop",
+0.4
+],
+[
+0,
+1.0,
+"ding",
+0.16
+],
+[
+0,
+1.1,
+"cheer",
+0.14
+]
+]
+}
+],
+"outro": 1
+}

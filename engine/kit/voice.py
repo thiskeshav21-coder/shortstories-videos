@@ -15,7 +15,7 @@ for si,lines in enumerate(S):
     for w,x in zip(ws,wt):
       words.append([w,round(pos-st+d*c/sum(wt),3),round(pos-st+d*(c+x)/sum(wt),3)]);c+=x
     out+=[a,np.zeros(int(.16*SR))];pos+=d+.16
-  ex=.12 if si<len(S)-1 else 1.0
+  ex=1.0 if si==len(S)-1 else .3 if J.get('outro') and si==len(S)-2 else .12
   out.append(np.zeros(int(ex*SR)));pos+=ex
   sc.append(dict(start=st,marks=marks,words=words))
 F=30

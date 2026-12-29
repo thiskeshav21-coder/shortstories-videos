@@ -5,3 +5,4 @@
 4. `bash engine/kit/build.sh NAME` writes `videos/NAME.mp4`. Look at sampled frames before posting.
 Framing: at fov 42 the visible half-width is 0.216 x camera distance. Labels sit in the top sixth, captions at 69% height.
 Characters are original block people and animals: no brand logos or known characters.
+Endings: add a ninth scene in story.json starting with "Subscribe ..." or "Which ..." plus "outro":1, and the kit draws the shared ending. Alternate the two.

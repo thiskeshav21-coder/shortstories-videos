@@ -84,7 +84,19 @@ function txt(s,x,y,z,col,sc=1,rot=0){c.save();c.translate(x,y);c.rotate(rot);c.s
 // caption groups
 TL.forEach(s=>{const g=[];let k=[];s.words.forEach((w,i)=>{k.push(w);const L=k.map(x=>x[0]).join(' ').length;const nx=s.words[i+1];if(/[.,?!]$/.test(w[0])||!nx||k.length>=3||L+nx[0].length>15){g.push(k);k=[]}});s.g=g});
 let SC,ST;
-function start(scenes,statics){SC=scenes;ST=statics;ST.forEach(g=>S.add(g));window.ready=1}
+// shared call-to-action ending, added when story.json has one more scene than story.js
+function outro(){const sub=/^sub/i.test(TL[TL.length-1].words[0][0]);const g=new T.Group();
+ const p1=person({hat:'hair',hair:'#4a2c18',shirt:'#ffd23f',pants:'#2f5fa8',nobelt:1}),p2=person({hat:'cap',hatc:'#ff5a5a',shirt:'#3fd07a',pants:'#3b3f52',skin:'#c98a5c',nobelt:1});
+ const bd=(x,w,h,bg,fg,rim='#ffffff')=>{const b=D3(new T.Group()),m=sign(x,w,h,bg,fg);m.position.z=.21;b.add(mk(bx(w+.4,h+.4,.38,0,0,0,rim,.16)),m);return b};
+ const b1=bd('SUBSCRIBE',5,1.35,'#e8323c','#ffffff'),b2=bd('SUBSCRIBED!',5,1.35,'#1f9a4a','#ffffff'),q=['#ffd23f','#ff7ab0','#5dd6ff'].map(c=>bd('?',1.4,1.7,c,'#14141f'));
+ const hand=D3(mk(bx(.42,1.3,.4,0,.65,0,'#ffffff',.14),bx(1.35,1,.44,.3,-.35,0,'#ffffff',.18),bx(.4,.7,.42,-.5,-.2,0,'#ffffff',.14,0,.5),bx(1.45,.5,.5,.3,-1,0,'#3f7fd6',.08)));
+ g.add(mk(bx(9,.5,6,0,.25,-.6,'#7a5cff',.12),bx(9.3,.16,6.3,0,.5,-.6,'#ffd23f',.06)));
+ return[g,(t,[a])=>{ground.position.y=0;ground.material.color.set('#4a38a8');sky.material.uniforms.a.value.set('#5b3fd6');sky.material.uniforms.b.value.set('#ff9ad0');S.fog.color.set('#ff9ad0');hemi.intensity=1.75;sun.intensity=2.9;sun.color.set('#fff0cf');
+  look(lerp(-.8,.6,t/3),3.6,lerp(15.6,14.4,ez(t/1.5)),0,3.1,0);const hit=t-.95;
+  [[p1,-1.55],[p2,1.55]].forEach(([p,x],i)=>{const up=!sub||hit>0;at(p,x,.55+(up?abs(sin(t*8+i))*.3:0),.6,-x*.1);p.say(abs(sin(t*10+i)));if(sub&&hit>0){p.aL.rotation.set(0,0,-2.6+sin(t*11)*.2);p.aR.rotation.set(0,0,2.6-sin(t*11)*.2)}else if(sub){(i?p.aL:p.aR).rotation.set(0,0,i?-2.3:2.3)}else{p.aL.rotation.set(0,0,-1.1);p.aR.rotation.set(0,0,1.1);p.head.rotation.z=sin(t*5+i)*.12;p.brow(-.2)}});
+  if(sub){const b=hit>.06?b2:b1;at(b,0,5.05,.2,0);b.scale.setScalar(max(.001,back(t/.3))*(1-.14*sin(cl(hit/.16+.3)*PI)*(hit>-.05)));at(hand,lerp(4.5,1.1,ez(t/.85))+(hit>.2?(hit-.2)*2:0),lerp(1,3.6,ez(t/.85))-(hit>.2?(hit-.2)*2.6:0),1.5,0);hand.rotation.z=.25;burst(hit,0,4.8,.8,80);if(hit>.6)confetti(t,12,-1);lab('CRAZY STORIES',hit>0?.95:9,{c:Y,z:135})}
+  else{q.forEach((b,i)=>{const w=t-.1-i*.2;at(b,(i-1)*2.05,(i==1?4.95:4.8)+sin(t*4+i)*.15,.2,sin(t*2.5+i)*.2);b.scale.setScalar(max(.001,back(w/.3))*(w>0));b.rotation.z=(1-i)*.08});if(t>1)confetti(t,12,-1);lab('COMMENT BELOW!',.75,{c:Y,z:130})}}]}
+function start(scenes,statics){if(TL.length===scenes.length+1){const[g,f]=outro();scenes=[...scenes,f];statics=[...statics,g]}SC=scenes;ST=statics;ST.forEach(g=>S.add(g));window.ready=1}
 let focus=[0,0,-3],sunOff=[12,26,14];const setFocus=(x,z)=>{focus=[x,0,z]};
 window.draw=(si,f)=>{const s=TL[si],t=f/30,d=s.n/30;labels.length=0;focus=[0,0,-3];ST.forEach((g,i)=>g.visible=i==si);dyn.forEach(m=>{m.visible=false;if(m.reset){m.rotation.order='XYZ';m.reset()}});
  SC[si](t,s.marks,d);sun.target.position.set(...focus);sun.position.set(focus[0]+sunOff[0],sunOff[1],focus[2]+sunOff[2]);sky.position.copy(cam.position);
